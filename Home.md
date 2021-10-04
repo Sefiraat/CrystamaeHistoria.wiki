@@ -2,7 +2,7 @@
 
 Crystamae Historia is a Slimefun4 addon that adds a suite of magical spells and a progression system for crafting and unlocking new spells.
 
-Any major event or experience leaves it's mark on the surrounding area. Historia allows you to harness this by drawing out the raw essence of these experiences from blocks.
+Any major event or experience leaves its mark on the surrounding area. Historia allows you to harness this by drawing out the raw essence of these experiences from blocks.
 
 ## The Chronicler
 The Chronicler Panel is a magical device that allows you to draw out the stories that any Minecraft block has experienced. These stories, once discovered, can be read from the block. Stories have a type, based on the type of experience that created it.
