@@ -7,6 +7,12 @@ Any major event or experience leaves its mark on the surrounding area. Historia 
 ## The Chronicler
 The Chronicler Panel is a magical device that allows you to draw out the stories that any Minecraft block has experienced. These stories, once discovered, can be read from the block. Stories have a type, based on the type of experience that created it.
 
+
+<p align="center">
+  <img width="900" height="486" src="https://github.com/Sefiraat/CrystamaeHistoria/blob/master/images/wiki/wiki_chronicler_panel.gif?raw=true">
+</p>
+![]()
+
 ## The Realisation Altar
 The Realisation Altar will take the stories that have been discovered on blocks and slowly draw out the magical energy from them. This energy slowly begins to crystalize around the altar and, when fully matured, can be broken giving you magic in its physical form. The type of crystal you get is dependent on the type of story that was used to form it.
 
