@@ -1,4 +1,4 @@
-![](./images/logo/logo_large.png)
+![](images/logo/logo_large.png)
 
 Crystamae Historia is a Slimefun4 addon (currently a work in progress with much work left to do!) that adds a suite of
 magical spells and a progression system for crafting and unlocking new spells.
@@ -13,7 +13,7 @@ experienced. These stories, once discovered, can be read from the block. Stories
 experience that created it.
 
 
-![](../images/wiki/wiki_chronicler_panel.gif)
+![](images/wiki/wiki_chronicler_panel.gif)
 
 ## The Realisation Altar
 
@@ -21,7 +21,7 @@ The Realisation Altar will take the stories that have been discovered on blocks 
 from them. This energy slowly begins to crystallize around the altar and, when fully matured, can be broken giving you
 magic in its physical form. The type of crystal you get is dependent on the type of story that was used to form it.
 
-![](./images/wiki/wiki_realisation_altar.gif)
+![](images/wiki/wiki_realisation_altar.gif)
 
 ## The Liquefaction Basin
 
@@ -32,7 +32,7 @@ absorbed to create a magical artefact, the result being based on the types of Cr
 Be careful when using the basin though, a wrong recipe will ruin all your materials and, sometimes, have devastating
 effects.
 
-![](./images/wiki/wiki_liquefaction_basin.gif)
+![](images/wiki/wiki_liquefaction_basin.gif)
 
 ## Magical Plates
 
@@ -44,7 +44,7 @@ Configurator.
 Plates hold the potential for a magical spell but will need refilling with Crystamae as the magical energy is used.
 There is no limit to the stored Crystamae. You can recharge a plate by dropping it into a basin.
 
-![](./images/wiki/wiki_plate_filling.gif)
+![](images/wiki/wiki_plate_filling.gif)
 
 ## Stave Configurator
 
@@ -54,17 +54,17 @@ magic. The configurator allows you to add/remove 4 plates to the Stave at any gi
 a specific player action (Left, Right, Shift-Left and Shift-Right click). Plates can be added and removed freely to
 customise your load-out whenever.
 
-![](./images/wiki/wiki_stave_configurator.gif)
+![](images/wiki/wiki_stave_configurator.gif)
 
 ## Spells
 
 The end result of all your hard work? Spells! With a fleet of 70 spells at your disposal, and more to come, you will
 always be able to find the spell you need for the job
 
-![](./images/wiki/wiki_spell_chaos.gif)
+![](images/wiki/wiki_spell_chaos.gif)
 
-![](./images/wiki/wiki_spell_rof.gif)
+![](images/wiki/wiki_spell_rof.gif)
 
-![](./images/wiki/wiki_spell_ethereal.gif)
+![](images/wiki/wiki_spell_ethereal.gif)
 
-![](./images/wiki/wiki_spell_push.gif)
+![](images/wiki/wiki_spell_push.gif)
