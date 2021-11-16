@@ -61,10 +61,10 @@ customise your load-out whenever.
 The end result of all your hard work? Spells! With a fleet of 70 spells at your disposal, and more to come, you will
 always be able to find the spell you need for the job
 
-<p align="center"><img src="../images/wiki/wiki_spell_chaos.gif" width="600"/></p>
+<p align="center"><img src="..\images\wiki\wiki_spell_chaos.gif" width="600"/></p>
 
-<p align="center"><img src="../images/wiki/wiki_spell_rof.gif" width="600"/></p>
+<p align="center"><img src="..\images\wiki\wiki_spell_rof.gif" width="600"/></p>
 
-<p align="center"><img src="../images/wiki/wiki_spell_ethereal.gif" width="600"/></p>
+<p align="center"><img src="..\images\wiki\wiki_spell_ethereal.gif" width="600"/></p>
 
-<p align="center"><img src="../images/wiki/wiki_spell_push.gif" width="600"/></p>
+<p align="center"><img src="..\images\wiki\wiki_spell_push.gif" width="600"/></p>
