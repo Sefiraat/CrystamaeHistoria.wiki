@@ -13,7 +13,7 @@ experienced. These stories, once discovered, can be read from the block. Stories
 experience that created it.
 
 
-![](images/wiki/wiki_chronicler_panel.gif)
+<img src="images/wiki/wiki_chronicler_panel.gif" width="128"/>
 
 ## The Realisation Altar
 
