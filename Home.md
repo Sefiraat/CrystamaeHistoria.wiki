@@ -1,4 +1,4 @@
-![](images/logo/logo_large.png)
+![](https://github.com/Sefiraat/CrystamaeHistoria/blob/master/images/logo/logo_large.png?raw=true)
 
 Crystamae Historia is a Slimefun4 addon (currently a work in progress with much work left to do!) that adds a suite of
 magical spells and a progression system for crafting and unlocking new spells.
@@ -13,15 +13,15 @@ experienced. These stories, once discovered, can be read from the block. Stories
 experience that created it.
 
 
-<p align="center"><img src="../images/wiki/wiki_chronicler_panel.gif" width="600"/></p>
+<p align="center"><img width="900" src="https://github.com/Sefiraat/CrystamaeHistoria/blob/master/images/wiki/wiki_chronicler_panel.gif?raw=true"></p>
 
 ## The Realisation Altar
 
 The Realisation Altar will take the stories that have been discovered on blocks and slowly draw out the magical energy
-from them. This energy slowly begins to crystallize around the altar and, when fully matured, can be broken giving you
+from them. This energy slowly begins to crystalize around the altar and, when fully matured, can be broken giving you
 magic in its physical form. The type of crystal you get is dependent on the type of story that was used to form it.
 
-<p align="center"><img src="../images/wiki/wiki_realisation_altar.gif" width="600"/></p>
+<p align="center"><img width="900" src="https://github.com/Sefiraat/CrystamaeHistoria/blob/master/images/wiki/wiki_realisation_altar.gif?raw=true"></p>
 
 ## The Liquefaction Basin
 
@@ -32,7 +32,7 @@ absorbed to create a magical artefact, the result being based on the types of Cr
 Be careful when using the basin though, a wrong recipe will ruin all your materials and, sometimes, have devastating
 effects.
 
-<p align="center"><img src="../images/wiki/wiki_liquefaction_basin.gif" width="600"/></p>
+<p align="center"><img width="900" src="https://github.com/Sefiraat/CrystamaeHistoria/blob/master/images/wiki/wiki_liquefaction_basin.gif?raw=true"></p>
 
 ## Magical Plates
 
@@ -44,27 +44,24 @@ Configurator.
 Plates hold the potential for a magical spell but will need refilling with Crystamae as the magical energy is used.
 There is no limit to the stored Crystamae. You can recharge a plate by dropping it into a basin.
 
-<p align="center"><img src="../images/wiki/wiki_plate_filling.gif" width="600"/></p>
+<p align="center"><img width="900" src="https://github.com/Sefiraat/CrystamaeHistoria/blob/master/images/wiki/wiki_plate_filling.gif?raw=true"></p>
 
 ## Stave Configurator
 
 A Stave is, surprisingly, very easy to craft and source. The downside being is that the Stave does nothing by itself.
 Just like some sorcerers use runes to imbue a staff with magic, the Stave requires a filled Magical Plate to channel
-magic. The configurator allows you to add/remove 4 plates to the Stave at any given time. Each plate binds its spell to
+magic. The configurator allows you to add/remove 4 plates to the Stave at any given time. Each plate binds it's spell to
 a specific player action (Left, Right, Shift-Left and Shift-Right click). Plates can be added and removed freely to
 customise your load-out whenever.
 
-<p align="center"><img src="../images/wiki/wiki_stave_configurator.gif" width="600"/></p>
-
 ## Spells
 
-The end result of all your hard work? Spells! With a fleet of 70 spells at your disposal, and more to come, you will
-always be able to find the spell you need for the job
+The end result of all your hard work? Spells!
 
-<p align="center"><img src="..\images\wiki\wiki_spell_chaos.gif" width="600"/></p>
+<p align="center"><img width="900" src="https://github.com/Sefiraat/CrystamaeHistoria/blob/master/images/wiki/wiki_spell_chaos.gif?raw=true"></p>
 
-<p align="center"><img src="..\images\wiki\wiki_spell_rof.gif" width="600"/></p>
+<p align="center"><img width="900" src="https://github.com/Sefiraat/CrystamaeHistoria/blob/master/images/wiki/wiki_spell_rof.gif?raw=true"></p>
 
-<p align="center"><img src="..\images\wiki\wiki_spell_ethereal.gif" width="600"/></p>
+<p align="center"><img width="900" src="https://github.com/Sefiraat/CrystamaeHistoria/blob/master/images/wiki/wiki_spell_ethereal.gif?raw=true"></p>
 
-<p align="center"><img src="..\images\wiki\wiki_spell_push.gif" width="600"/></p>
+<p align="center"><img width="900" src="https://github.com/Sefiraat/CrystamaeHistoria/blob/master/images/wiki/wiki_spell_push.gif?raw=true"></p>
